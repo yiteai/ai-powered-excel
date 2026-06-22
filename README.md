@@ -33,7 +33,9 @@
 ---
 ## 中文版
 
-# 用 AI 生成你看不懂的公式
+# 用 AI 搞定 Excel：从公式到自动化
+
+> 不需要记公式，不需要懂编程。用 AI 生成 VLOOKUP、透视表、VBA 脚本——职场人、运营、财务必读的 Excel 提效手册。20 章，200+ Prompt 案例，完全免费。
 
 **📖 在线免费阅读全文:[https://tools.yiteai.com/books/ai-excel](https://tools.yiteai.com/books/ai-excel)**
 
